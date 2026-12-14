@@ -6,10 +6,10 @@ theme = "hugo-initio"
 [params]
     name = "CIMVO-95"
     description = "Conseil des Institutions <br> Musulmanes du Val d'Oise - 95"
-    email = "contact@cimvo.fr"
+    email = "lecimvo95@gmail.com , contact@cimvo95.fr"
     phone = "+234 23 9873237"
     address = "26 Av. du Hazay, 95800 Cergy, France"
-    year = 2022
+    year = 2026
     avatar = "images/logo.png"
     avatarclass = "circle"
     background = ""
@@ -51,7 +51,8 @@ theme = "hugo-initio"
     weight = 5
 
 [params.disqus]
-    site = "hugo-initio-site.disqus.com"
+    site = "cimvo95.fr"
+	#site = "hugo-initio-site.disqus.com"
 
 [params.sharethis]
     property = "123456789012345678901234"
